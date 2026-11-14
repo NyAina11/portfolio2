@@ -374,7 +374,7 @@ export const smallProjects: SmallProject[] = [
       'Un générateur de CV assisté par Gemini : l’IA aide à rédiger et propose des mises en page à partir d’une description. Le rendu A4 à l’écran est identique au PDF exporté, et la clé d’API reste côté serveur.',
     stack: ['React', 'TypeScript', 'API Gemini', 'Vercel'],
     links: [
-      { label: 'Voir en ligne', href: 'https://generateur-de-cv-vert.vercel.app', kind: 'live' },
+      { label: 'Voir en ligne', href: 'https://generateur-de-cv-beta.vercel.app', kind: 'live' },
       { label: 'Code', href: 'https://github.com/NyAina11/Generateur-de-CV', kind: 'code' },
     ],
   },
